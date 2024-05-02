@@ -39,7 +39,9 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+
+![JourneyMap-Page-3 drawio](https://github.com/AsimN2002/CO453/assets/145754922/e9a1d6ac-7a47-4586-bfbd-1e693bf00fa8)
+
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
@@ -48,14 +50,21 @@ Only one of the the following features is required to achieve an outstanding app
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![1st screenshot](https://github.com/AsimN2002/CO453/assets/145754922/60427b41-76fc-4c82-a1c8-5c1c278aa12e)
+
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+
+![2nd screenshot](https://github.com/AsimN2002/CO453/assets/145754922/dcc54e9a-4e59-4ea1-9b0d-2a4354923aac)
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+
+![3rd screenshot](https://github.com/AsimN2002/CO453/assets/145754922/97ecf468-c6a3-4d5d-8245-ab072d2d85b3)
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
@@ -63,16 +72,17 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![test run screenshot](https://github.com/AsimN2002/CO453/assets/145754922/5290d6d6-5290-43a7-bac9-993dd45bd797)
+
 
 *This screen shot needs replacing by the students own unit testing*
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
+| 01 | Miles to Feet | miles = 5.0  | 26400  |  | |
+| 02 | Feet to Miles | feet = 6500 | 1.23 |  | |
+| 03 | Miles to Metres | metres = 1.0 |  1609.34 |  | |
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
@@ -80,7 +90,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
+| 01 | Invalid distance | miles = 3.0m | Error Message & repeat|  invalid entry & repeat  | test has worked |
 | 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
