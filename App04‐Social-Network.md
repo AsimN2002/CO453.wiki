@@ -28,7 +28,8 @@ The user can:-
 *to be replaced by the student*      
 ![Class Diagram] 
 ![app 4 uml diagram]
-(https://github.com/AsimN2002/CO453/assets/145754922/5c1afbcb-076f-44f0-94cc-16fd3800bba0)
+
+![app 4 uml diagram](https://github.com/AsimN2002/CO453/assets/145754922/3abcfe9c-29f0-4786-8c48-46481cfe5170)
 
 
 ## Testing
