@@ -80,19 +80,25 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 5.0  | 26400  |  | |
-| 02 | Feet to Miles | feet = 6500 | 1.23 |  | |
-| 03 | Miles to Metres | metres = 1.0 |  1609.34 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 5.0  | 26400  | 26400  |Test was successful |
+| 02 | Feet to Miles | feet = 6500 | 1.23 | 1.23  | Test was successful |
+| 03 | Miles to Metres | metres = 2.0 | 3218.68  | 3218.68  | Test was successful |
+| 04 | Metres to Miles | metres = 2500.55 | 1.55 | 1.55  | Test was successful |
+| 05 | Metres to Feet | metres = 3.0 | 9.84 | 9.84  | Test was successful |
+| 06 | Feet to Metres | feet = 5.45  | 1.66 | 1.66  | Test was successful |
+| 07 | Metres to Miles | metres= 3500 | 2.17 | 2.17  | Test was successful |
+| 08 | Metres to Feet | metres=4.0 | 13.12 | 13.12  | Test was successful |
+| 09 | Feet to Miles | feet = 7000 | 1.33 | 1.33  | Test was successful |
+| 10 | Miles to Feet | miles= 3.1 | 4988.95 | 4988.95  | Test was successful |
+| 11 | Feet to Metres | feet = 3.5 | 1.07 | 1.07  | Test was successful |
+| 12 | Feet to Metres | feet = 5.0 | 1.52 | 1.52  | Test was successful |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 3.0m | Error Message & repeat|  invalid entry & repeat  | test has worked |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 02 | Invalid distance | miles = -40 | Error Message & repeat | invalid entry & repeat  | test has worked |
+| 03 | Invalid unit choice | choice = 35 | Error Message & & repeat | invalid entry & repeat  | test has worked |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
