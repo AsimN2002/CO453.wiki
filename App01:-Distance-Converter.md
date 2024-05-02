@@ -45,6 +45,9 @@ Only one of the the following features is required to achieve an outstanding app
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
+![image](https://github.com/AsimN2002/CO453/assets/145754922/95f19ed9-826c-4bb7-8bae-c7ff181e123d)
+
+
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
