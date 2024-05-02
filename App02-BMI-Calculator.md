@@ -40,6 +40,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 *The student should add an activity diagram here summarising the program activities*
 ### UML Class Diagram (10 Marks)
+![app 2 uml diagram](https://github.com/AsimN2002/CO453/assets/145754922/ea7d3d47-c97e-4975-8897-db47670b9603)
+
+
 ### UML Class Diagram
 *The student should add a full class diagram here*
 
@@ -66,10 +69,31 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+| 01 | Min Normal Metric | height = 1.5, weight = 49.3 kg | BMI = 21.91 | BMI = 21.91 Normal weight  | Test Successful  |
+| 02 | Underweight Imperial | Height = 6 feet, height = 7 inches, Weight = 9 stones, weight = 5 pounds | BMI = 14.76 | BMI = 14.76 Underweight  | Test Successful  |
+| 03 | Max Underweight Metric | height = 1.90, weight = 44kg | BMI = 12.19 | BMI = 12.19 Underweight  | Test Successful  |
+| 04 | Min Normal Imperial | Height = 5 feet, height = 15 inches, Weight = 11 stones, weight = 7 pounds | BMI = 20.12 | BMI = 20.12 Normal Weight  | Test Successful |
+| 05 | Min Normal Metric | height = 1.7, weight = 65 kg | BMI = 22.49 | BMI = 22.49 Normal Weight  |Test Successful  |
+| 06 | Max Normal Imperial | Height = 5 feet, height = 9 inches, Weight = 11 stones, weight = 0 pounds | BMI = 22.74 | BMI = 22.74 Normal Weight  |Test Successful  |
+| 07 | Max Normal Metric | height = 1.77, weight = 62 kg | BMI = 19.79 | BMI = 19.79 Normal Weight  |Test Successful  |
+| 08 | Min Overweight Metric | height = 1.6, weight = 70 kg | BMI = 27.34 | BMI = 27.34 Overweight  |Test Successful  |
+| 09 | Min Overweight Imperial | Height = 5 feet, Height = 2 inches, Weight = 10 stones, weight = 1pounds | BMI = 25.79 | BMI = 25.79 Overweight  |Test Successful  |
+| 10 | Max Overweight Imperial | Height = 6 feet, Height = 6 inches, Weight = 15 Stones, Weight = 10 pounds | BMI = 25.42 | BMI = 25.42 Overweight  | Test Successful |
+| 11 | Max Overweight Imperial | Height = 5 feet, Height = 5 inches, Weight = 11 Stones, Weight = 1pounds | BMI = 25.79 | BMI = 25.79 Overweight  | Test Successful |
+| 12 | Max Overweight Metric | height = 1.6, weight = 78 kg | BMI = 30.47 | BMI = 30.47 Obese | Test Successful |
+| 13 | Min Obese Class1 Imperial | Height = 4 feet, Height = 9 Inches, Weight = 12 Stones, Weight = 4 Pounds | BMI = 37.22 | BMI = 37.22 Obese  |Test Successful  |
+| 14 | Min Obese Cl1 Metric | height = 1.4, weight = 80.2 kg | BMI = 40.92 | BMI = 40.92 Obese  |Test Successful  |
+| 15 | Max Obese Cl1 Imperial | Height = 5 feet, height = 9 inches, weight = 18 stones, Weight = 7 pounds | BMI = 38.25 | BMI = 38.25 Obese  |Test Successful  |
+| 16 | Max Obese Cl1 Metric | height = 1.6, weight = 89 kg | BMI = 34.77 | BMI = 34.77 Obese  |Test Successful  |
+| 17 | Min Obese Cl2 Imperial | Height = 5 feet, height= 1 inches, weight = 15 stones, Weight = 14 pounds| BMI = 42.32 |BMI = 42.32 Obese  |Test Successful  |
+| 18 | Min Obese Cl2 Metric | height = 1.423, weight = 81kg | BMI = 40.00 | BMI = 40.00 Obese  |Test Successful  |
+| 19 | Underweight max | height = 1.5, weight = 85 kg | BMI = 37.78 | BMI = 37.78 Obese  |Test Successful  |
+| 20 | Max Obese Cl2 Metric | height = 1.6, weight = 88 kg | BMI = 34.37 | BMI = 34.37 Obese  |Test Successful  |
+| 21 | Max Obese Cl3 Imperial | Height = 5 feet, height = 9 inches, weight - 17 stones, Weight = 20 pounds | BMI = 38.10 | BMI = 38.10 Obese |Test Successful  |
+| 22 | Min Obese Cl3 Metric | height = 1.625, weight = 100kg | BMI = 37.87 | BMI = 37.87 Obese  |Test Successful  |
+| 23 | Min Obese Cl3 Imperial | Height = 5 feet, Height = 2 inches, Weight = 15 stones, Weight = 35 pounds | BMI = 44.81 |BMI = 44.81 Obese  |Test Successful  |
+| 24 | Max Obese Cl3 Metric | height = 1.6, weight = 120 kg | BMI = 46.87 | BMI = 46.87 Obese  |Test Successful  |
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
