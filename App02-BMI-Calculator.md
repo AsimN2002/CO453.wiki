@@ -12,6 +12,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Calculates and displays their BMI value.
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
 6. Outputs the WHO (World Health Organisation) weight status as illustrated below
+
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
 | Underweight | < 18.50 |
@@ -41,6 +42,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Class Diagram (10 Marks)
 ### UML Class Diagram
 *The student should add a full class diagram here*
+
+![app2 diagram screenshot](https://github.com/AsimN2002/CO453/assets/145754922/48abcfff-6175-4ca8-ad3b-ae3a160d21b3)
+
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -49,12 +54,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 *Please replace this example console screen shot*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+  
+![app 2 screenshot of test](https://github.com/AsimN2002/CO453/assets/145754922/985658ff-680f-4e5a-843a-e5da54d28d2a)
+
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+   
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
