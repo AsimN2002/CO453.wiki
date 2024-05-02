@@ -25,7 +25,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram
 *to be inserted by the student*
 
-![app 3 uml diagram](https://github.com/AsimN2002/CO453/assets/145754922/075912cf-3bb3-484b-a414-52174cf0e383)
+![JourneyMap-Page-5 drawio](https://github.com/AsimN2002/CO453/assets/145754922/745818b9-2765-4399-8dfc-d1d0c1ff8afc)
+
 
 
 ### UML: Class Diagram 
