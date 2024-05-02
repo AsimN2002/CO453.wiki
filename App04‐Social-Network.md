@@ -22,10 +22,14 @@ The user can:-
 [Example Use Case Diagram]()
 *to be replaced by the student*      
 [Example Use Case Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04%20UseCaseDiagram.pdf)
+![JourneyMap-Page-6 drawio](https://github.com/AsimN2002/CO453/assets/145754922/e70234a8-2783-4e8c-8430-48d48d5f90fc)
+
 
 ### UML: Class Diagram
 *to be replaced by the student*
-*to be replaced by the student*      
+*to be replaced by the student* 
+
+     
 ![Class Diagram] 
 ![app 4 uml diagram]
 
