@@ -74,8 +74,21 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+Emoji Reactions and Comments: Emoji reactions would increase the expressiveness and engagement of post interaction. To improve this interaction even more, emoji comments from users could be accepted.
+
+Comment moderation: The platform would be safer and easier to use if a capability to automatically identify and remove offensive remarks were implemented. This is essential to preserving a pleasant atmosphere in the community.
+
+GIF Comments: Encouraging users to leave GIF comments would inject some humor and energy into talks, enhancing their vibrancy and aesthetic appeal.
+
+trending subjects Section: To encourage visitors to interact with popular content and stay informed about ongoing conversations, a section highlighting trending subjects based on likes and comments would be helpful.
+
+Notifications: Users would stay more connected and involved in the community if a notification system was put in place to inform them of new posts and interactions (likes and comments) on their postings.
+
+Rich Text Formatting: Including text formatting options like bullet points, bold, and italics would enhance the posts' readability and visual appeal while facilitating more articulate and well-organized information.
+
+System Restrictions: The system is currently limited to one message and photo post at a time, does not permit picture comments, does not display pictures—only image titles are displayed—and does not have a graphical user interface. The platform is less intuitive as a result of these restrictions on user involvement.
+
+Post accessibility: Currently, it can be difficult for users to find individual posts without knowing the post ID. This procedure might be made simpler to improve user experience by simplifying interaction and navigation.
+
+In conclusion, even if the app has accomplished its main goals, adding these more features would not only solve the present issues but also greatly improve the platform's general functioning and user engagement. The software will now be more engaging, user-friendly, and compliant with contemporary social media trends thanks to these enhancements.
