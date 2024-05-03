@@ -105,8 +105,19 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+Restricted Unit Options: The user's options are limited as there are currently just three units supported by the application. Adding more units to this, such as yards, kilometers, and inches, would improve the app's usefulness.
+
+Absence of Conversion History: A feature that records users' conversion histories would be helpful. This would improve the user experience by enabling them to refer to previous conversions without having to do the conversion again.
+
+Custom Conversion Inputs: Custom unit conversions are needed in order to enable users to customize the tool to meet more specialized requirements.
+
+Experience and User Interface: The program might be more user-friendly and has a weak user interface. One way to improve the tool's usability would be to enable users to go back to prior steps without having to restart the application.
+
+Single Conversion constraint: One could argue that the system's ability to manage just one conversion at a time is a constraint. For users working with different units, it could be more effective to allow numerous concurrent conversions.
+
+Web Version Availability: Although the program satisfies the criteria for having a web version, more enhancements to the online interface may draw and keep users.
+
+Rounding Options: Adding the ability to round the results would give users a more accurate and personalized converting experience.
+
+In conclusion, even though the app satisfies the minimum standards, it may be much improved to better satisfy the demands of its users in the areas of unit variety, user experience, functionality, and interface design.
