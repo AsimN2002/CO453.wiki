@@ -96,8 +96,17 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+Performance as of right now: The application satisfies the initial set of requirements and provides the fundamental features needed for health tracking.
+
+Visualization: The program is devoid of graphical elements that would enable users to see their development over time. Such visual aids would improve user participation and offer lucid insights into their health patterns.
+
+Goal-setting: As of right now, there isn't a tool that lets users make and monitor their own health-related objectives. By providing consumers with clear goals to strive for, this may be implemented and greatly improve the user experience.
+
+User Profiles and Data Saving: The app's usefulness for numerous users and long-term tracking is limited by the lack of user profiles and a data saving option. Allowing users to create individualized profiles and store and examine historical data could improve the app's ability to support ongoing health management.
+
+Customization Options: At the moment, users are unable to alter BMI categories or other health indicators in accordance with their own or particular medical professionals' recommendations. Offering customization choices would improve the app's relevance and personalization by increasing its ability to adjust to the needs of specific users.
+
+Real-Time Calculations: Including real-time calculation tools that update as the user types will increase functionality and user interaction, making the app more responsive and dynamic. This is especially true for web-based apps.
+
+In conclusion, the app satisfies the necessary needs, but it may be improved significantly in terms of customization, interactive elements, and presentation to become a more complete tool for managing and tracking health.
