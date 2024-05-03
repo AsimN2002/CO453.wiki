@@ -57,8 +57,20 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Evaluation (20 Marks)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+Individual Student Profiles: The software would be greatly enhanced if each student had a personal login and profile. In addition to making each user's experience unique, this functionality would make it simple for teachers to access and keep track of each student's academic achievement, which might be incredibly helpful for individualized learning support.
+
+Flexible Grade Boundaries: At this time, grade boundaries cannot be changed in the program. By incorporating this feature, educators could tailor grading systems to meet diverse assessment criteria or learning objectives, hence increasing the tool's adaptability to a range of assessment scenarios.
+
+Parental Access: It would be a great addition to have a gateway where parents could see the grades of their children. Better communication between the home and the school would be made possible by this transparency, assisting parents in keeping track of their child's academic progress.
+
+Adding graphical representations of grades and academic achievement to the user interface has the potential to significantly improve how teachers and students engage with the data. Visual aids can increase the visibility and interest of trends and changes.
+
+Grade Prediction: By incorporating a feature that forecasts grades based on past performance trends and data, instructors and students may be able to plan and execute academic interventions and plans with greater insight.
+
+Improved Features: At the moment, the system is unable to do basic tasks like adding new students or updating data for students who receive better grades after being referred. It would strengthen and improve the usability of the system to provide these features, in addition to the ability to remove, amend, and update records.
+
+Developments to the User Interface: Although the application satisfies the most basic functional requirements, a more user-friendly and easily navigable graphical user interface would improve the system's overall user experience.
+
+
+In conclusion, even though the program has accomplished its basic goals, its usefulness and efficacy in an educational setting might be greatly increased with the addition of customized profiles, more interactivity, and more administrative control. It would become a more complete tool for monitoring student performance and encouraging academic advancement with these enhancements.
