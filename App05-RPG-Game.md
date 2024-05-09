@@ -8,52 +8,75 @@ You can start the game from scratch with a new MonogGame project (see the videos
 [App05 MonoGame Template created by Derek and Andrei by clicking on the **Use this Template** Button](https://github.com/BNU-CO453/App05MonoGame) or     
 [App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
 [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
-   
-![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
+
+
 # General Game Requirements
-*The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
-The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features.  You can use other languages such as Java or Python.
-## Basic Features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-3. As the player proceeds their score can be increased by certain acts.
-4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-5. There should be graphical setting or background for the game.
-## Advanced Features
-6. The game contains fixed objects such as walls, trees, rocks.
-7. The game should contain collision detection between the player object and other objects
-8. Some of the moving characters are animated.
-9. The game contains projectiles
-10. The game can spawn enemies
+Proposed Features:
 
-## Outstanding Features
-11. The game contains sound effects
-12. The game contains music
-11. The game contains sound effects and music
-12. The game demonstrates outstanding game play
+-The player can move in all directions
 
-# Game Use Case Diagram (20 Marks)
-# Game Analysis & Design
-## Game Use Case Diagram 
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
-# Use Case Descriptions (20 Marks)
+-There must be some sort of object that gets in the players way e.g. enemies and blocks
+
+-the player will have a health value which decreases if enemies hit the player
+
+-there must be at least 2 levels
+
+-the characters must be animated
+
+-each level should have a different theme / sprites
+
+-there must be fixed objects like blocks
+
+-the player must be able to shoot projectiles
+
+-the game must have sound effects
+
+Brief overview of the game:
+In this game you have 3 level in each level you have different types of obstacles and enemies to win against once you beat everyone and reach the reach 3 you win the game, if you die you will have to restart again. 
 
 ## Use Case Descriptions 
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (10 marks)
 
-## Game Class Diagram 
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
-# Game Class Diagram (10 marks)
+![Untitled Diagram-Page-21 drawio](https://github.com/AsimN2002/CO453/assets/145754922/daf578d9-b04f-4f16-a304-0f403b6400e6)
 
 ## Game Class Diagram 
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 
+![Untitled Diagram-Page-31 drawio](https://github.com/AsimN2002/CO453/assets/145754922/ba6b6013-e653-41e8-ab68-e38775b2691e)
+
+
 # Game Testing
 ## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
+
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
+
+Menu Screen
+![menu screenshot](https://github.com/AsimN2002/CO453/assets/145754922/20139947-5239-4f4e-b726-25b7b69d1b2a)
+
+Level 
+![level screenshot](https://github.com/AsimN2002/CO453/assets/145754922/d9525552-e3e0-4a45-aa2e-363363f01bb7)
+
+Level 1
+
+![level1](https://github.com/AsimN2002/CO453/assets/145754922/42d54b1f-7a26-4009-945e-8dfe11dceb35)
+
+Level 2
+
+![level 2 screenshot](https://github.com/AsimN2002/CO453/assets/145754922/1ac2e893-b46b-4156-9f37-2f82c8677d6e)
+
+Level 3 
+
+![level 3 screenshot](https://github.com/AsimN2002/CO453/assets/145754922/b65e3159-8acb-4552-ba11-dcf1badb5f0a)
+
+You Died
+
+![you died screenshot](https://github.com/AsimN2002/CO453/assets/145754922/66b8faa0-5cb9-4fbb-b44d-087a0afa3226)
+
+
+
+
 ## Game Walkthrough (46 Marks awarded in Testing)
 
 ## Screen Shots
