@@ -52,25 +52,25 @@ In this game you have 3 level in each level you have different types of obstacle
 ## Screen Shots (16 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 
-Menu Screen
+## Menu Screen
 ![menu screenshot](https://github.com/AsimN2002/CO453/assets/145754922/20139947-5239-4f4e-b726-25b7b69d1b2a)
 
-Level 
+## Level Screen
 ![level screenshot](https://github.com/AsimN2002/CO453/assets/145754922/d9525552-e3e0-4a45-aa2e-363363f01bb7)
 
-Level 1
+## Level 1
 
 ![level1](https://github.com/AsimN2002/CO453/assets/145754922/42d54b1f-7a26-4009-945e-8dfe11dceb35)
 
-Level 2
+## Level 2
 
 ![level 2 screenshot](https://github.com/AsimN2002/CO453/assets/145754922/1ac2e893-b46b-4156-9f37-2f82c8677d6e)
 
-Level 3 
+## Level 3 
 
 ![level 3 screenshot](https://github.com/AsimN2002/CO453/assets/145754922/b65e3159-8acb-4552-ba11-dcf1badb5f0a)
 
-You Died
+## You Died
 
 ![you died screenshot](https://github.com/AsimN2002/CO453/assets/145754922/66b8faa0-5cb9-4fbb-b44d-087a0afa3226)
 
