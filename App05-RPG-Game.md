@@ -15,21 +15,19 @@ Proposed Features:
 
 -The player can move in all directions
 
--There must be some sort of object that gets in the players way e.g. enemies and blocks
+-the player has a health value which decreases if enemies hit the player
 
--the player will have a health value which decreases if enemies hit the player
+-there are more than 2 levels
 
--there must be at least 2 levels
+-the characters are animated
 
--the characters must be animated
+-each level have a different theme / sprites
 
--each level should have a different theme / sprites
-
--there must be fixed objects like blocks
+-there are fixed objects which are walls.
 
 -the player must be able to shoot projectiles
 
--the game must have sound effects
+-the game has sound effects
 
 Brief overview of the game:
 In this game you have 3 level in each level you have different types of obstacles and enemies to win against once you beat everyone and reach the reach 3 you win the game, if you die you will have to restart again. 
@@ -38,6 +36,15 @@ In this game you have 3 level in each level you have different types of obstacle
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (10 marks)
 
+| Use Case | Description |
+|:---:|-----|
+| Game Start | This is the first action where the player begins playing the game. This could involve loading the game environment.
+| Levels | Once the game starts the user can choose between 3 levels.
+| Kill enemies | Your aim is to kill all the enemies, cannons, aliens and on the 3rd level kill the people.
+| Avoid Enemies | Try to save your health and avoid enemies damage.
+| Save Health | Use the shield and save your health.
+| Win/Lose | If you win the game the system will take you to a screen saying you won, if you loose the system will take you to other screen where it will say you lost and can restart the game. 
+| Restart | This use case enables the player to restart the game if they lose or decide to start over. It will reset the game state to the beginning of the level.
 
 ![Untitled Diagram-Page-21 drawio](https://github.com/AsimN2002/CO453/assets/145754922/daf578d9-b04f-4f16-a304-0f403b6400e6)
 
