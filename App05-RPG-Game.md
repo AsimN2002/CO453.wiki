@@ -32,6 +32,11 @@ Proposed Features:
 Brief overview of the game:
 In this game you have 3 level in each level you have different types of obstacles and enemies to win against once you beat everyone and reach the reach 3 you win the game, if you die you will have to restart again. 
 
+
+### Game Files are All in the google drive below
+
+https://drive.google.com/drive/folders/1GtTQRsgDmpeRKpv52KMCBdJ6_DIcAH1Z
+
 ## Use Case Descriptions 
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 # Game Class Diagram (10 marks)
@@ -83,21 +88,19 @@ In this game you have 3 level in each level you have different types of obstacle
 ![you died screenshot](https://github.com/AsimN2002/CO453/assets/145754922/66b8faa0-5cb9-4fbb-b44d-087a0afa3226)
 
 
-
-
-## Game Walkthrough (46 Marks awarded in Testing)
-
-## Screen Shots
-*At least 4 screen shots Game start, middle and end
-*A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *A live demonstration or video example of loosing the game*
 
+*A live demonstration or video of winning the game*
+
+https://github.com/AsimN2002/CO453/assets/145754922/c083fa9a-3d78-4cc8-820f-265ba87b61dd
+
+
+*An live demonstration or video example of loosing the game*
+
+https://github.com/AsimN2002/CO453/assets/145754922/13b2411a-a11c-416f-a951-144454d6602b
+
+
+
 # Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+Overall, I've met all the requirements we had at the start, and I'm really happy with the animations and sprites, as well as how the enemies behave. But if I had more time to work on it again, I'd like to add more enemies and more levels and make the game harder to play so it will attract more users. I also want to add more features in the game such as health kits so you can regain health from health kits. Another cool feature would be having different types of enemies with various attributes, like different speeds and health, to make the game more interesting. I would like to make the game longer and more fun to play. 
